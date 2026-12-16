@@ -16,13 +16,13 @@ The project aims to support agricultural quality control by automating rice vari
 
 The trained model classifies rice images into five categories:
 
-\- Arborio
+- Arborio
 
-\- Basmati
+- Basmati
 
-\- Ipsala
+- Ipsala
 
-\- Jasmine
+- Jasmine
 
 \- Karacadag
 
