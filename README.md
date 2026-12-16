@@ -1,8 +1,8 @@
-\# RiceAI – Rice Variety Classification Using CNNs
+# RiceAI – Rice Variety Classification Using CNNs
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -24,33 +24,32 @@ The trained model classifies rice images into five categories:
 
 - Jasmine
 
-\- Karacadag
+- Karacadag
 
 
 
 A Streamlit web application is also developed to allow users to upload rice images and receive predictions from the trained CNN model.
 
 
-
-\## Project Objectives
-
-
-
-\- Develop a CNN model for rice variety classification.
-
-\- Perform data preprocessing and exploratory data analysis.
-
-\- Apply image augmentation to improve model generalization.
-
-\- Train and evaluate the deep learning model.
-
-\- Compare model performance using evaluation metrics.
-
-\- Develop an interactive Streamlit application for image classification.
+## Project Objectives
 
 
 
-\## Dataset
+- Develop a CNN model for rice variety classification.
+
+- Perform data preprocessing and exploratory data analysis.
+
+- Apply image augmentation to improve model generalization.
+
+- Train and evaluate the deep learning model.
+
+- Compare model performance using evaluation metrics.
+
+- Develop an interactive Streamlit application for image classification.
+
+
+
+## Dataset
 
 
 
@@ -58,21 +57,16 @@ The project uses a rice image dataset containing five rice varieties.
 
 
 
-| Rice Variety | Number of Images |
+Rice Variety  Number of Images 
 
-|---|---:|
 
-| Arborio | 15,000 |
 
-| Basmati | 15,000 |
-
-| Ipsala | 15,000 |
-
-| Jasmine | 15,000 |
-
-| Karacadag | 15,000 |
-
-| \*\*Original Total\*\* | \*\*75,000\*\* |
+Arborio | 15,000 |
+Basmati | 15,000 |
+Ipsala | 15,000 |
+Jasmine | 15,000 |
+Karacadag | 15,000 |
+*Original Total\*75,000*
 
 
 
@@ -82,171 +76,101 @@ After duplicate removal, the dataset contained \*\*74,703 images\*\*.
 
 The dataset was divided into:
 
-\- Training: 52,292 images
-
-\- Validation: 11,205 images
-
-\- Testing: 11,206 images
+- Training: 52,292 images
+- Validation: 11,205 images
+- Testing: 11,206 images
 
 
+## Methodology
 
-\## Methodology
+### 1. Data Preprocessing
 
-
-
-\### 1. Data Preprocessing
-
-\- Image resizing to 224 × 224 pixels.
-
-\- Conversion of images into RGB format.
-
-\- Pixel normalization using division by 255.
-
-\- Duplicate image detection and removal.
-
-\- Dataset splitting into training, validation, and testing sets.
+- Image resizing to 224 × 224 pixels.
+- Conversion of images into RGB format.
+- Pixel normalization using division by 255.
+- Duplicate image detection and removal.
+- Dataset splitting into training, validation, and testing sets.
 
 
-
-\### 2. Data Augmentation
-
+### 2. Data Augmentation
 
 
 The following augmentation techniques were applied:
-
-\- Random horizontal flipping.
-
-\- Random rotation.
-
-\- Random zooming.
-
-
+- Random horizontal flipping.
+- Random rotation.
+- Random zooming.
 
 These techniques help the model learn different image variations.
 
 
-
-\### 3. CNN Model Architecture
-
-
+### 3. CNN Model Architecture
 
 The improved CNN model consists of:
 
-
-
-\- Four convolutional blocks.
-
-\- Batch Normalization.
-
-\- ReLU activation.
-
-\- Max Pooling layers.
-
-\- Global Average Pooling.
-
-\- Dropout regularization.
-
-\- Fully connected output layer with five classes.
-
-\- Softmax activation for classification.
-
-
+- Four convolutional blocks.
+- Batch Normalization.
+- ReLU activation.
+- Max Pooling layers.
+- Global Average Pooling.
+- Dropout regularization.
+- Fully connected output layer with five classes.
+- Softmax activation for classification.
 
 The model was trained using the Adam optimizer.
 
 
-
-\## Model Results
-
-
+## Model Results
 
 The improved CNN model achieved the following test performance:
 
+ Evaluation Metric | Result |
 
-
-| Evaluation Metric | Result |
-
-|---|---:|
-
-| Test Accuracy | 97.79% |
-
-| Test Loss | 0.0693 |
-
+#Test Accuracy | 97.79% |
+#Test Loss | 0.0693 |
 
 
 Additional evaluation results are available in the `results` folder.
 
-
-
 These include:
 
-\- Model comparison results.
+- Model comparison results.
+- Classification report.
+- Final model evaluation results.
+- Confusion matrix.
+- Training and validation curves.
 
-\- Classification report.
-
-\- Final model evaluation results.
-
-\- Confusion matrix.
-
-\- Training and validation curves.
-
-
-
-\## Streamlit Web Application
-
-
+## Streamlit Web Application
 
 The project includes an interactive Streamlit application.
-
-
-
 Users can:
 
-1\. Upload a rice image.
+1. Upload a rice image.
 
-2\. Preview the uploaded image.
+2. Preview the uploaded image.
 
-3\. Get the predicted rice variety.
+3. Get the predicted rice variety.
 
-4\. View class-wise prediction scores.
+4. View class-wise prediction scores.
 
-5\. See a warning when prediction confidence is low.
-
-
-
-\## Technologies Used
+5. See a warning when prediction confidence is low.
 
 
-
-\- Python
-
-\- TensorFlow / Keras
-
-\- Convolutional Neural Networks (CNN)
-
-\- NumPy
-
-\- Pandas
-
-\- Matplotlib
-
-\- Seaborn
-
-\- Streamlit
-
-\- Pillow
-
-\- Jupyter Notebook
-
-\- Google Colab
+## Technologies Used
+- Python
+- TensorFlow / Keras
+- Convolutional Neural Networks (CNN)
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Streamlit
+- Pillow
+- Jupyter Notebook
+- Google Colab
 
 
+## Project Structure
 
-\## Project Structure
-
-
-
-```text
 
 RiceAI-App/
 
@@ -290,13 +214,9 @@ RiceAI-App/
 
 ```
 
+## How to Run the Application
 
-
-\## How to Run the Application
-
-
-
-\### Step 1: Clone the Repository
+### Step 1: Clone the Repository
 
 
 
@@ -307,8 +227,7 @@ git clone YOUR\_GITHUB\_REPOSITORY\_URL
 ```
 
 
-
-\### Step 2: Navigate to the Project
+### Step 2: Navigate to the Project
 
 
 
@@ -319,8 +238,7 @@ cd RiceAI-App
 ```
 
 
-
-\### Step 3: Create a Virtual Environment
+### Step 3: Create a Virtual Environment
 
 
 
@@ -331,8 +249,7 @@ python -m venv venv
 ```
 
 
-
-\### Step 4: Activate the Virtual Environment
+### Step 4: Activate the Virtual Environment
 
 
 
@@ -376,41 +293,26 @@ The application will open in your web browser.
 
 
 
-\## Limitations
+## Limitations
 
 
-
-\- The model is trained to classify only five specific rice varieties.
-
-\- It may assign a rice variety to an image that does not contain rice.
-
-\- Prediction confidence should be interpreted carefully.
-
-\- Model performance may vary with image quality, lighting, and backgrounds.
+- The model is trained to classify only five specific rice varieties.
+- It may assign a rice variety to an image that does not contain rice.
+- Prediction confidence should be interpreted carefully.
+- Model performance may vary with image quality, lighting, and backgrounds.
 
 
-
-\## Conclusion
-
-
+## Conclusion
 
 RiceAI demonstrates how deep learning and computer vision can be applied to agricultural image classification.
 
-
-
 The improved CNN model achieved 97.79% test accuracy, demonstrating strong classification performance across the five rice varieties.
-
-
 
 The Streamlit application provides a simple interface for using the trained model and exploring its predictions.
 
 
+## Project Team
 
-\## Project Team
-
-
-
-\- Sidra Batool
-
-\- Amna Nadeem
+- Sidra Batool
+- Amna Nadeem
 
